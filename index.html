@@ -1,44 +1,55 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>IRONMAN</title>
-</head>
-<body bgcolor="red">
-    <h1> AVENGERS ASSEMBLED</h1>
-    <table border="1" width="100%">
-        <tr>
-            <th>Number</th>
-            <th>Name</th>
-            <th>Age</th>
-            <th>Code</th>
-        </tr>
-        <tr>
-            <td>1</td>
-            <td>Thor</td>
-            <td>1500</td>
-            <td>point breaker</td>
-        </tr>
-        <tr>
-            <td>2</td>
-            <td>Ironman</td>
-            <td>48</td>
-            <td>genius billionaire playboy philanthropist</td>
-        </tr>
-    </table>
-    <a href="https://www.youtube.com/watch?v=8ugaeA-nMTc"> Watch Trailer</a>
-    <h3>Ironman</h3>
-    <ol>
-        <li>Genius-level intellect</li>
-        <li>Proficient scientist and engineer</li>
-        <li>Powered armor suit</li>
-    </ol>
-    <ul>
-        <li>Thor</li>
-        <li>Ironman</li>
-    </ul>
+<meta charset="UTF-8">
+<title>Student Form Validation</title>
 
-    <img src="https://www.pngall.com/wp-content/uploads/50-512.png" alt="Ironman Image" width="200" height="200">
+<link rel="stylesheet" href="style.css">
+<script src="script.js"></script>
+
+</head>
+
+<body>
+
+<div class="container">
+
+<h1>Student Registration</h1>
+<p class="subtitle">Please fill the form below</p>
+
+<form name="myForm" onsubmit="return validation();">
+
+<div class="form-group">
+<label>Name</label>
+<input type="text" name="Name" placeholder="Enter your name">
+</div>
+
+<div class="form-group">
+<label>Department</label>
+
+<select name="Department">
+<option value="-1" selected>Select your department</option>
+<option value="AIML">AIML</option>
+<option value="CE">CE</option>
+<option value="CSE">CSE</option>
+<option value="ECE">ECE</option>
+<option value="EEE">EEE</option>
+<option value="ME">ME</option>
+</select>
+
+</div>
+
+<div class="form-group">
+<label>College</label>
+<input type="text" name="college" placeholder="Enter your college name">
+</div>
+
+<div class="form-group">
+<input type="submit" value="Submit">
+</div>
+
+</form>
+
+</div>
+
 </body>
 </html>
